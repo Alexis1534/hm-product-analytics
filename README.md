@@ -20,7 +20,7 @@
 Нужен Python 3.10+ и около 8 ГБ оперативной памяти (Google Colab подходит).
 
 ```bash
-git clone <ссылка на репозиторий>
+git clone https://github.com/Alexis1534/hm-product-analytics
 cd hm-product-analytics
 pip install -r requirements.txt
 
